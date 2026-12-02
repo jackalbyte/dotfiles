@@ -8,7 +8,7 @@ require("plugins.blink")
 
 --colorthemes
 --require("plugins.rosepine")
-require("plugins.gruvbox")
+require("plugins.tokyonight")
 
 require("plugins.comment")
 require("plugins.gitsigns")
